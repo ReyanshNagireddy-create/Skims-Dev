@@ -40,6 +40,10 @@ packages = ["src/skim_api"]
 asyncio_mode = "auto"
 testpaths = ["tests"]
 pythonpath = ["src"]
+markers = [
+    "e2e: end-to-end tests that hit real external services (Supabase, Voyage). Skipped by default.",
+]
+addopts = "-m 'not e2e'"
 
 [tool.ruff]
 line-length = 100
